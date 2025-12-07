@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "amAyKqXvWtRzxkwvVtTLI2MLYB1wd5NC9yMc/NuwQYiEUOJVwzaGutH1RweIqHFf/X8Gci90YpeQ6WPBCqkHHA==",
+  "success": true,
+  "projectFilePath": "/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/HexagonalLibraryProject.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/aslisavas/.nuget/packages/mediatr/12.2.0/mediatr.12.2.0.nupkg.sha512",
+    "/Users/aslisavas/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/Users/aslisavas/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

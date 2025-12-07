@@ -1,0 +1,6 @@
+@HexagonalLibraryProject.ApiHost_HostAddress = http://localhost:5114
+
+GET {{HexagonalLibraryProject.ApiHost_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

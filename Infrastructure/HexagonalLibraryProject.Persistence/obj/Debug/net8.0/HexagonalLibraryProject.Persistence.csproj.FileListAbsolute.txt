@@ -1,0 +1,17 @@
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/bin/Debug/net8.0/HexagonalLibraryProject.Persistence.deps.json
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/bin/Debug/net8.0/HexagonalLibraryProject.Persistence.dll
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/bin/Debug/net8.0/HexagonalLibraryProject.Persistence.pdb
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/bin/Debug/net8.0/HexagonalLibraryProject.Application.dll
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/bin/Debug/net8.0/HexagonalLibraryProject.Domain.dll
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/bin/Debug/net8.0/HexagonalLibraryProject.Domain.pdb
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/bin/Debug/net8.0/HexagonalLibraryProject.Application.pdb
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/HexagonalLibraryProject.Persistence.csproj.AssemblyReference.cache
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/HexagonalLibraryProject.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/HexagonalLibraryProject.Persistence.AssemblyInfoInputs.cache
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/HexagonalLibraryProject.Persistence.AssemblyInfo.cs
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/HexagonalLibraryProject.Persistence.csproj.CoreCompileInputs.cache
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/Hexagona.48CD31D5.Up2Date
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/HexagonalLibraryProject.Persistence.dll
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/refint/HexagonalLibraryProject.Persistence.dll
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/HexagonalLibraryProject.Persistence.pdb
+/Users/aslisavas/HexagonalLibraryProject/Infrastructure/HexagonalLibraryProject.Persistence/obj/Debug/net8.0/ref/HexagonalLibraryProject.Persistence.dll

@@ -1,0 +1,17 @@
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/bin/Debug/net8.0/HexagonalLibraryProject.WebApi.deps.json
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/bin/Debug/net8.0/HexagonalLibraryProject.WebApi.dll
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/bin/Debug/net8.0/HexagonalLibraryProject.WebApi.pdb
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/bin/Debug/net8.0/HexagonalLibraryProject.Application.dll
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/bin/Debug/net8.0/HexagonalLibraryProject.Domain.dll
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/bin/Debug/net8.0/HexagonalLibraryProject.Application.pdb
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/bin/Debug/net8.0/HexagonalLibraryProject.Domain.pdb
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/HexagonalLibraryProject.WebApi.csproj.AssemblyReference.cache
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/HexagonalLibraryProject.WebApi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/HexagonalLibraryProject.WebApi.AssemblyInfoInputs.cache
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/HexagonalLibraryProject.WebApi.AssemblyInfo.cs
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/HexagonalLibraryProject.WebApi.csproj.CoreCompileInputs.cache
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/Hexagona.E325ACD8.Up2Date
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/HexagonalLibraryProject.WebApi.dll
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/refint/HexagonalLibraryProject.WebApi.dll
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/HexagonalLibraryProject.WebApi.pdb
+/Users/aslisavas/HexagonalLibraryProject/Presentation/HexagonalLibraryProject.WebApi/obj/Debug/net8.0/ref/HexagonalLibraryProject.WebApi.dll

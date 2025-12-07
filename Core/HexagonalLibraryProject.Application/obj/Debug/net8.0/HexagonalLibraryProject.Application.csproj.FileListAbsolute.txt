@@ -1,0 +1,15 @@
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/bin/Debug/net8.0/HexagonalLibraryProject.Application.deps.json
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/bin/Debug/net8.0/HexagonalLibraryProject.Application.dll
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/bin/Debug/net8.0/HexagonalLibraryProject.Application.pdb
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/bin/Debug/net8.0/HexagonalLibraryProject.Domain.dll
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/bin/Debug/net8.0/HexagonalLibraryProject.Domain.pdb
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/HexagonalLibraryProject.Application.csproj.AssemblyReference.cache
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/HexagonalLibraryProject.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/HexagonalLibraryProject.Application.AssemblyInfoInputs.cache
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/HexagonalLibraryProject.Application.AssemblyInfo.cs
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/HexagonalLibraryProject.Application.csproj.CoreCompileInputs.cache
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/Hexagona.31C0DC9C.Up2Date
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/HexagonalLibraryProject.Application.dll
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/refint/HexagonalLibraryProject.Application.dll
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/HexagonalLibraryProject.Application.pdb
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Application/obj/Debug/net8.0/ref/HexagonalLibraryProject.Application.dll

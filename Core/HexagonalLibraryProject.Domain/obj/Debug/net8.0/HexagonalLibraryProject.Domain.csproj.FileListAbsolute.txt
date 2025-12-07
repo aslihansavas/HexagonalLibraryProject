@@ -1,0 +1,11 @@
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/bin/Debug/net8.0/HexagonalLibraryProject.Domain.deps.json
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/bin/Debug/net8.0/HexagonalLibraryProject.Domain.dll
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/bin/Debug/net8.0/HexagonalLibraryProject.Domain.pdb
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/obj/Debug/net8.0/HexagonalLibraryProject.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/obj/Debug/net8.0/HexagonalLibraryProject.Domain.AssemblyInfoInputs.cache
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/obj/Debug/net8.0/HexagonalLibraryProject.Domain.AssemblyInfo.cs
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/obj/Debug/net8.0/HexagonalLibraryProject.Domain.csproj.CoreCompileInputs.cache
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/obj/Debug/net8.0/HexagonalLibraryProject.Domain.dll
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/obj/Debug/net8.0/refint/HexagonalLibraryProject.Domain.dll
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/obj/Debug/net8.0/HexagonalLibraryProject.Domain.pdb
+/Users/aslisavas/HexagonalLibraryProject/Core/HexagonalLibraryProject.Domain/obj/Debug/net8.0/ref/HexagonalLibraryProject.Domain.dll
